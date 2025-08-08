@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="A structured HTML5 webpage demonstrating lists, tables, media, and a validated form." />
+  <title>Enhanced HTML5 Page with Form</title>
+</head>
+
+<body>
+  <header>
+    <h1>HTML5 Enhanced Page</h1>
+    <p>This page demonstrates lists, tables, embedded media, and a fully validated HTML5 form.</p>
+  </header>
+
+  <main>
+    <!-- SECTION 1: Lists -->
+    <section>
+      <h2>Top 5 Web Development Skills</h2>
+      <ol>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Accessibility</li>
+        <li>SEO Basics</li>
+      </ol>
+
+      <h3>Tools You Might Use</h3>
+      <ul>
+        <li>Visual Studio Code</li>
+        <li>Git & GitHub</li>
+        <li>Chrome DevTools</li>
+      </ul>
+    </section>
+
+    <!-- SECTION 2: Table -->
+    <section>
+      <h2>Course Schedule</h2>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Week</th>
+            <th>Topic</th>
+            <th>Assignment Due</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>HTML Basics</td>
+            <td>Intro Page</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Forms & Tables</td>
+            <td>Enhanced Form</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- SECTION 3: Media -->
+    <section>
+      <h2>Sample Media</h2>
+
+      <h3>Image</h3>
+      <img src="images/comp_pic.jpg" alt="image of a computer" width="300" height="200"/>
+
+      <h3>Audio</h3>
+      <audio controls>
+        <source src="audio/Lion-Roar-Sound-Effect.mp3" type="audio/mp3" />
+      </audio>
+
+      <h3>Video</h3>
+      <video width="320" height="240" controls>
+        <source src="video/Marvel_Comics_Intro.mp4" type="video/mp4" />
+      </video>
+    </section>
+
+    <!-- SECTION 4: Form -->
+    <section>
+      <h2>Student Registration Form</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Personal Details</legend>
+
+          <label for="fullname">Full Name:</label><br />
+          <input type="text" id="fullname" name="fullname" required minlength="3" placeholder="Your full name" autocomplete="name" /><br /><br />
+
+          <label for="email">Email Address:</label><br />
+          <input type="email" id="email" name="email" required placeholder="example@domain.com" autocomplete="email" /><br /><br />
+
+          <label for="age">Age:</label><br />
+          <input type="number" id="age" name="age" min="18" max="100" required /><br /><br />
+
+          <label for="phone">Phone Number:</label><br />
+          <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit phone number" required /><br /><br />
+        </fieldset>
+
+        <fieldset>
+          <legend>Course Preferences</legend>
+
+          <label for="course">Select a course:</label><br />
+          <select id="course" name="course" required>
+            <option value="">--Choose a course--</option>
+            <option value="html">HTML5</option>
+            <option value="css">CSS3</option>
+            <option value="js">JavaScript</option>
+          </select><br /><br />
+
+          <label>Preferred Mode of Study:</label><br />
+          <input type="radio" id="online" name="mode" value="online" required />
+          <label for="online">Online</label><br />
+          <input type="radio" id="offline" name="mode" value="offline" />
+          <label for="offline">Offline</label><br /><br />
+        </fieldset>
+
+        <fieldset>
+          <legend>Additional Information</legend>
+
+          <label for="comments">Comments:</label><br />
+          <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Write something here..."></textarea><br /><br />
+
+          <input type="checkbox" id="agree" name="agree" required />
+          <label for="agree">I agree to the terms and conditions</label><br /><br />
+
+          <input type="submit" value="Submit Form" />
+          <input type="reset" value="Reset Form" />
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Ruth Njogu. All rights reserved.</p>
+  </footer>
+</body>
+</html>
